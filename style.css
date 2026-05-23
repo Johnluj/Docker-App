@@ -98,20 +98,25 @@ ul {
     width: 80%;
     background: #0a0a0a;
     transform: translateX(100%);
-    transition: transform 0.3s ease;
+    transition: transform 0.3s ease, visibility 0.3s;
     display: flex;
     align-items: center;
     justify-content: center;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.menu-tray.open {
+    transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
 }
 
 .menu-tray ul {
     flex-direction: column;
     gap: 2rem;
     text-align: center;
-}
-
-.menu-tray.open {
-    transform: translateX(0);
 }
 
 button.get-started {
@@ -161,6 +166,9 @@ button.get-started:hover {
     width: 80%;
     max-width: 800px;
     margin-top: 2rem;
+    min-height: 200px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
 }
 
 .featured .logos {
