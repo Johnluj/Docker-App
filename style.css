@@ -51,10 +51,6 @@ a {
     }
 }
 
-body * {
-    animation: fadeUp 1s ease forwards;
-}
-
 header {
     position: sticky;
     top: 0;
@@ -296,7 +292,7 @@ footer .links {
 }
 
 @media (max-width: 768px) {
-    ul {
+    nav > ul {
         display: none;
     }
     .burger {
